@@ -12,6 +12,13 @@ Reference final design for building
 
 ## Firmware
 
+### Prerequisites (to have)
+
+- PlatformIO extension
+- Visual Studio Code
+
+### Steps
+
 Open PlatformIO in [firmware directory](./firmware), let it download as shown below:
 
 ![pio loading](./assets/Code_AUguxinO69.png)
