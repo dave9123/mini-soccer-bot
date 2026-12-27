@@ -1,6 +1,10 @@
 # Mini Soccer Bot
 
+![](./assets/e704633b-6c8f-4214-96c8-1485858cd5f0a.JPEG)
+
 An RC mini soccer bot
+
+
 
 ## To do
 
