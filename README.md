@@ -18,7 +18,7 @@ Open PlatformIO in [firmware directory](./firmware), let it download as shown be
 
 Once done, on bottom left click Checkmark icon (Upload)
 
-![upload button pio](aXr1K8mqHs.png)
+![upload button pio](./assets/aXr1K8mqHs.png)
 
 ## BOM
 
