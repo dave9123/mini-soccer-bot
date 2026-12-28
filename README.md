@@ -51,6 +51,8 @@ Once done, on bottom left click Checkmark icon (Upload)
 | AWG18              | Red & White ~1m |
 | ESP32 Classic      | 1               |
 | PS3/PS4 controller | 1               |
+| BTS9760B           | 2               |
+| _and patience_     | inf (trust)     |
 
 ## To do
 
