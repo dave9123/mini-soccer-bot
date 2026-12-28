@@ -10,6 +10,15 @@ Check [final design](./cad/Combined.stl) for combined, print each items in [cad/
 
 Reference final design for building
 
+## Wiring
+
+| Driver | RPWM | LPWM | R_IS | L_IS |
+|---|---:|---:|---:|---:|
+| BTS 1 left | 18 | 5 | 26 | 25 |
+| BTS 2 right | 27 | 32 | 23 | 19 |
+
+![wiring diagram](./assets/firefox_VNnHkWsi7j.jpg)
+
 ## Firmware
 
 ### Prerequisites (to have)
