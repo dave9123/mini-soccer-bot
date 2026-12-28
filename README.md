@@ -12,6 +12,12 @@ Reference final design for building
 
 ## Firmware
 
+After cloning repo, pull Git submodule for firmware repo:
+
+```bash
+git submodule update --init --recursive
+```
+
 Open PlatformIO in [firmware directory](./firmware), let it download as shown below:
 
 ![pio loading](./assets/Code_AUguxinO69.png)
@@ -22,12 +28,13 @@ Once done, on bottom left click Checkmark icon (Upload)
 
 ## BOM
 
-- 4x JGA25
-- A ton of ABS filament for printing [design](#cad)
-- AWG18 for wiring
-- ESP32 classic
-- PS3/PS4 controller
-- And a buttload amount of patience (because it's indeed that bad)
+| Item               | Amount          |
+| ------------------ | --------------- |
+| JGA25 motor        | 4               |
+| ABS filament       | ~1kg            |
+| AWG18              | Red & White ~1m |
+| ESP32 Classic      | 1               |
+| PS3/PS4 controller | 1               |
 
 ## To do
 
