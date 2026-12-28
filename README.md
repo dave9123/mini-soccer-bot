@@ -12,18 +12,18 @@ Reference final design for building
 
 ## Firmware
 
-After cloning repo, pull Git submodule for firmware repo:
-
-```bash
-git submodule update --init --recursive
-```
-
 ### Prerequisites (to have)
 
 - PlatformIO extension
 - Visual Studio Code
 
 ### Steps
+
+After cloning repo, pull Git submodule for firmware repo:
+
+```bash
+git submodule update --init --recursive
+```
 
 Open PlatformIO in [firmware directory](./firmware), let it download as shown below:
 
