@@ -18,13 +18,20 @@ After cloning repo, pull Git submodule for firmware repo:
 git submodule update --init --recursive
 ```
 
+### Prerequisites (to have)
+
+- PlatformIO extension
+- Visual Studio Code
+
+### Steps
+
 Open PlatformIO in [firmware directory](./firmware), let it download as shown below:
 
 ![pio loading](./assets/Code_AUguxinO69.png)
 
 Once done, on bottom left click Checkmark icon (Upload)
 
-![upload button pio](aXr1K8mqHs.png)
+![upload button pio](./assets/aXr1K8mqHs.png)
 
 ## BOM
 
